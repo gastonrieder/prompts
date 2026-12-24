@@ -36,3 +36,5 @@ Build and test commands, `verify` skills, and product, design or security docs.
 ## Credits
 
 `skills/plain-writing` is copied from [docwriter-org/plain-writing-skill](https://github.com/docwriter-org/plain-writing-skill) under the MIT License.
+
+`skills/founding-designer` is copied from [rjmahesh/founding-designer](https://github.com/rjmahesh/founding-designer) under the MIT License. I changed its description so that it only covers visual design.

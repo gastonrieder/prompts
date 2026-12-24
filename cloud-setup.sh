@@ -1,7 +1,7 @@
 #!/bin/bash
 # Cloud setup: downloads the rules and skills into a Claude Code cloud session.
 # Needs this repo to be public. Add each new skill's folder name to SKILLS.
-SKILLS="plain-writing"
+SKILLS="plain-writing founding-designer"
 BASE="${PROMPTS_BASE:-https://raw.githubusercontent.com/gastonrieder/prompts/main}"
 
 fetch() {

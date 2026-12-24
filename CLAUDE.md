@@ -17,3 +17,7 @@
 - Keep solutions out of it. Agree it with me, then compare options.
 - At the end, check the result against it.
 - Skip this for small, obvious fixes.
+
+## Verify before you finish
+- If the project has a `verify` skill, run it before you say the work is done, and show me the output.
+- If it has none, say how you checked the work and what you didn't check. Once the project can run, suggest adding one.

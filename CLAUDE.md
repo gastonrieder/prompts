@@ -9,6 +9,13 @@
 - Cut anything that doesn't change what I'd do or decide.
 - Use the plain-writing skill for documents, READMEs, commit messages and PR descriptions.
 
+## Diagrams
+- Use a diagram to explain how parts connect, how something flows or what a change affects. Put it before the detail.
+- Show one idea per diagram, in about seven boxes with plain labels.
+- Draw what exists with solid lines and what is only planned with dashed lines.
+- In repo documents, use Mermaid, because GitHub displays it and it is easy to edit. Update it when the design changes.
+- Skip it when a sentence or a short list is clearer.
+
 ## Problem first
 - Before non-trivial work, write a short problem statement:
   - Ideal: what should be true

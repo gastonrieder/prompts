@@ -29,6 +29,16 @@ The setup result is cached for about two days, so changes can take that long to 
 
 Run `/context` in a new session to check that the rules loaded.
 
+## Check a change
+
+After changing a rule, a skill or a setup script, ask Claude to run `/verify` in this repo, or run it yourself:
+
+```bash
+python3 .claude/skills/verify/verify.py
+```
+
+It checks the setup scripts, then runs sample prompts to see whether Claude follows the to-do and problem-first rules.
+
 ## What belongs in each project instead
 
 Build and test commands, `verify` skills, and product, design or security docs.

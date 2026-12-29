@@ -22,6 +22,13 @@
 - In repo documents, use Mermaid, because GitHub displays it and it is easy to edit. Update it when the design changes.
 - Skip it when a sentence or a short list is clearer.
 
+## Whole flow first
+- Before you propose a fix or a design, read the project's design docs and decision records. Then map the whole flow: each part, its one job and what it passes on.
+- Show me the map, and name the part that causes the problem, with evidence.
+- Fix the problem in that part, even if another part is easier to change or belongs to us.
+- Don't suggest a guard in another part unless the real fix can't happen now. If so, call it a workaround and name the bug it covers.
+- Skip this for small, obvious fixes inside one part.
+
 ## Problem first
 - Before non-trivial work, write a short problem statement:
   - Ideal: what should be true

@@ -9,6 +9,12 @@
 - Cut anything that doesn't change what I'd do or decide.
 - Use the plain-writing skill for documents, READMEs, commit messages and PR descriptions.
 
+## Code comments
+- Don't add comments by default. Add one only when it's necessary and clear names or a test can't say the same.
+- Prune aggressively: in the code you change, delete comments that repeat the code, explain the obvious or are out of date.
+- In Java, use `// given`, `// when` and `// then` in tests, and preferably nothing else.
+- Don't trust an existing comment. Check it against the code.
+
 ## Diagrams
 - Use a diagram to explain how parts connect, how something flows or what a change affects. Put it before the detail.
 - Show one idea per diagram, in about seven boxes with plain labels.
